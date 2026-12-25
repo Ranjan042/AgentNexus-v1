@@ -6,7 +6,9 @@ AgentNexus is a work-in-progress AI-powered development platform built using a m
 
 The project uses **LangGraph** to orchestrate AI agents and **Docker** and **Kubernetes** to manage containerized development environments. It also explores service routing, WebSocket communication, terminal emulation, and deployment automation.
 
-> **Project status:** Under active development 🚧
+>Project Status: Preparing for Production Deployment 
+
+Core development is complete, and the project is currently undergoing deployment, infrastructure configuration, and production readiness improvements.
 
 ## Demo
 
